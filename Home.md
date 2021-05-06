@@ -39,6 +39,10 @@ Quote from St Augustine.
 
 ### Clock Regime
 
+### Coordinate Regime
+
+### Calendara Regime
+
 ## Time Scales and Calendars
 
 All defined timescales and calendars, as they are based on physical devices, have a temporal scope, That is, a time inerval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no method of determining them.    
