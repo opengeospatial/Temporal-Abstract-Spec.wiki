@@ -12,6 +12,10 @@ First cut at structuring resources to input into the Abstract spec
 
     draft OGC Temporal Best Practice from years ago
 
+    Calendrical Calculations, 3rd Edition
+
+    Ladybird Book: Time. (Children's book, but excellent 10 minute introduction.)
+
 1. Stakeholders in temporal infrastructure
 
 1. Examples of good and bad practice
