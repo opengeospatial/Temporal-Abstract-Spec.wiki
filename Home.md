@@ -18,6 +18,14 @@ First cut at structuring resources to input into the Abstract spec
 
 1. Stakeholders in temporal infrastructure
 
+    ISO
+
+    OGC Naming Authority
+
+    BIPM
+
+    IERS
+
 1. Examples of good and bad practice
 
 1. Examples or catalogue of temporal systems
