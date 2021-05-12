@@ -1,5 +1,8 @@
 ## Ontology Orientated
 
+[W3C OWL-Time](https://www.w3.org/TR/owl-time/)
+
+[ACDH-CH Linked Open Date Entities](https://vocabs.acdh.oeaw.ac.at/date_entities/en/)
 
 ## Schema Orientated
 
