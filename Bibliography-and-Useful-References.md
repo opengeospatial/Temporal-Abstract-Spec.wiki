@@ -16,14 +16,14 @@
 * Time, Calendars and Clocks, Series 601, Ladybird Books Ltd., 1973. (Children's book, but excellent 10 minute introduction.)
 
 ## Other 
-* International Atomic Time, TAI, Bureau International des Poids et Mesures, [BIPM](http://www.bipm.org)
+* Universal Coordinated Time (UTC) Bureau International des Poids et Mesures, [BIPM](http://www.bipm.org)
+* International Atomic Time (TAI) Bureau International des Poids et Mesures, [BIPM](http://www.bipm.org)
 * International Earth Rotation & Reference Systems Service, {IERS](http://www.iers.org)
 * Calendrical Calculations, Nachum Dershowitz, Edward M. Reingold. Paperback: 512 
 pages. Cambridge University Press; 3rd edition (10 Dec 2007) Language: English. ISBN10: 0521702380 ISBN-13: 978-0521702386 also the [authors' website](http://emr.cs.iit.edu/home/reingold/calendar-book/third-edition)
 * Planetary & Lunar Coordinates for Years 2001-2020, TSO, ISBN-10: 011 887312 1
 * Allen, J. F., 'Maintaining Knowledge about Temporal Intervals', Communications of the ACM, 1983, vol.26 pp. 832-843.
-* Universal Coordinated Time (UTC), 
-* Bureau International des Poids et Mesures (BIPM)
-* International Earth Rotation and Reference Systems Service (IERS). 
+
+ 
  
 
