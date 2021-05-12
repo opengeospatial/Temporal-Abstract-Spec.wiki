@@ -8,13 +8,7 @@ First cut at structuring resources to input into the Abstract spec
 
 1. Restrictive profiles of existing standards
 
-1. Other useful Documents
-
-    draft OGC Temporal Best Practice from years ago
-
-    Calendrical Calculations, 3rd Edition
-
-    Ladybird Book: Time. (Children's book, but excellent 10 minute introduction.)
+1. Other useful [Documents](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Bibliography-and-Useful-Documents)
 
 1. Stakeholders in temporal infrastructure
 
