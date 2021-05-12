@@ -4,6 +4,8 @@
 
 [ACDH-CH Linked Open Date Entities](https://vocabs.acdh.oeaw.ac.at/date_entities/en/) An Entity Model using SKOS to describe historical dates and provide lookups for the time concepts between 3000 BC and AD 3000, for the precision of day, month, year, decade, century, and millennium. 
 
+[ACDH-CH Linked Open Date Entities Unit of Time](https://vocabs.acdh.oeaw.ac.at/ut_entities/en/) is an entity model/schema using SKOS to describe the units of time for ACDH-CH Linked Open Date Entities.
+
 ## Schema Orientated
 
 
