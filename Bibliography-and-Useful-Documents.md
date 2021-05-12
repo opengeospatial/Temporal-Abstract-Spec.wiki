@@ -1,6 +1,6 @@
 ## Ontology Orientated
 
-[W3C OWL-Time](https://www.w3.org/TR/owl-time/)
+[W3C OWL-Time](https://www.w3.org/TR/owl-time/), identical to OGC 16-071r3
 
 [ACDH-CH Linked Open Date Entities](https://vocabs.acdh.oeaw.ac.at/date_entities/en/)
 
