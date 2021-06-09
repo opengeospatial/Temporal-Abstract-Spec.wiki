@@ -2,7 +2,7 @@
 
 First cut at structuring resources to input into the Abstract spec
 
-1. Minutes of the OGC Temporal Domain Working Group
+1. [Minutes of the OGC Temporal Domain Working Group](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Minutes-of-the-Temporal-Domain-Working-Group)
 
 1. Existing standards
 
