@@ -2,8 +2,8 @@
 
 While the Temporal Domain Working Group (Temporal DWG) is conducted as an open process, taking part in activities of the DWG other than contributing through GitHub issues, requires membership of the OGC and the DWG. 
 
-- Sign the [observer agreement](https://portal.opengeospatial.org/files/?artifact_id=91807).
-- Visit the portal [project page](https://portal.opengeospatial.org/?m=projects&a=view&project_id=627) and make sure you have subscribed to the email list.
+- DWGs do not require you to sign an observer agreement. 
+- Visit the portal [project page](https://portal.ogc.org/?m=projects&a=view&project_id=425&tab=0) and make sure you have subscribed to the email list by using the "Join List" link.
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/Temporal-Abstract-Spec).
 
 ## Meetings 
