@@ -7,7 +7,7 @@ While the Temporal Domain Working Group (Temporal DWG) is conducted as an open p
 - Ensure you are "watching" [this repository](https://github.com/opengeospatial/Temporal-Abstract-Spec).
 
 ## Meetings 
-Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=627&tab=2), stored in the OGC Portal in the [Temporal DWG project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=627&tab=2&artifact_id=).
+Members of the OGC can also access [recordings of the meetings](https://portal.ogc.org/?m=projects&a=view&project_id=425&tab=2), stored in the OGC Portal in the [Temporal DWG project folder](https://portal.ogc.org/index.php?m=projects&a=view&project_id=425&tab=2&artifact_id=).
 
 Next
  
