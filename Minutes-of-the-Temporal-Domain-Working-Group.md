@@ -22,4 +22,15 @@ Last
 
 - [2020 ??](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/)
 
+</p>
+</details>
+
 Pre-GitHub minutes and reports are in the OGC Portal
+
+## Progress
+
+TBD
+
+## Future Work
+
+TBD
