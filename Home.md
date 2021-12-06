@@ -182,17 +182,28 @@ Answers:
 2012-07-01T00:00:00Z minus  2012-06-30T23:59:00Z = 61 precisely because ‘Z’ implies UTC, and leap seconds only introduced at midnight UTC
 
 ### Mixed Regimes
+
 Astronomical times, local solar time, sidereal time, relativistic, helio-spatial, accountancy, etc 
 Requires observation of moon, sun or stars
+
 Could be several regimes:
+
 Observation based calendars
+
 Sidereal time
+
 Local Solar time, Mean Tropical Year
+
 Space weather time on Sun
+
 Relativistic
+
 Etc
+
 Plenty of realistic detailed use cases
+
 Accountancy? Weeks and months!
+
 Plenty of calendars in this regime
 
 ## Time Scales and Calendars
@@ -200,38 +211,66 @@ All defined timescales and calendars, as they are based on physical devices, hav
 
 ### registering temporal CRSs and Calendars
 Simple Temporal CRS form for registration
+
 Clearly specified and determined datum (epoch)
+
 May be absolute (E.g. specified in UTC or TAI)
+
 Or relative (start of ice core, start of Tiglathpileser III’s reign)
+
 Well defined and named unit of duration
+
 Well defined directions (+ and -)
+
 Normal arithmetic
+
 No missing or extra years, seconds, etc
+
 There is a value of zero at the datum
+
 There may be ‘earliest’ or ‘latest’ practical values
+
 Sensible CRS name
+
 Passes OGC-NA criteria
+
 URI scheme
+
 Has convincing use case to be separate from existing CRSs
 
-Some existing Coordinate reference systems in OGC NA
+### Some existing Coordinate reference systems in OGC NA
+
 http://www.opengis.net/def/crs/OGC/0/AnsiDate 
+
 http://www.opengis.net/def/crs/OGC/0/ChronometricGeologicTime
+
 http://www.opengis.net/def/crs/OGC/0/JulianDate
+
 http://www.opengis.net/def/crs/OGC/0/TruncatedJulianDate
+
 http://www.opengis.net/def/crs/OGC/0/UnixTime
-Coordinate system axes:
+
+### Coordinate system axes:
+
 http://www.opengis.net/def/axis/OGC/0/days 
+
 http://www.opengis.net/def/axis/OGC/0/mya
+
 http://www.opengis.net/def/axis/OGC/0/seconds 
-Datums:
-http://www.opengis.net/def/datum/OGC/0/AnsiDateDatum 
+
+### Datums:
+
+http://www.opengis.net/def/datum/OGC/0/AnsiDateDatum - days elapsed from 24-Nov-4714 BC (12h00 UTC), proleptic Gregorian calendar
+
 http://www.opengis.net/def/datum/OGC/0/JulianDateDatum
+
 http://www.opengis.net/def/datum/OGC/0/TruncatedJulianDateDatum
+
 http://www.opengis.net/def/datum/OGC/0/UnixTimeDatum
+
 http://www.opengis.net/def/datum/OGC/0/YearZeroDatum
 
-ANSI Date days elapsed from 24-Nov-4714 BC (12h00 UTC), proleptic Gregorian calendar.
+----
 
 
 
