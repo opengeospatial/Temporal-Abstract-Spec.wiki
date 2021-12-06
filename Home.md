@@ -12,7 +12,7 @@ First cut at structuring resources to input into the Abstract spec
 
 1. Stakeholders in temporal infrastructure
 
-    ISO
+    ISO is establishing an [Ad Hoc group on Time](https://committee.iso.org/sites/tc211/home/resolutions.html)
 
     OGC Naming Authority
 
