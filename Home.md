@@ -207,7 +207,7 @@ Accountancy? Weeks and months!
 Plenty of calendars in this regime
 
 ## Time Scales and Calendars
-All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time inerval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no method of determining them.    
+All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time interval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no method of determining them.    
 
 ### registering temporal CRSs and Calendars
 Simple Temporal CRS form for registration
