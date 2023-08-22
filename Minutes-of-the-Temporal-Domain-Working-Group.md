@@ -29,8 +29,10 @@ Pre-GitHub minutes and reports are in the OGC Portal
 
 ## Progress
 
-TBD
+A draft Abstract Conceptual Model for Time has been developed and will soon be sent to the OGC Architecture Board for their review and approval to release for Public Comment.
+
+There is also enough written material for a more detailed "Logical Model" using the ISO UML framework to show how the Concepts map to the ISO19111, ISO8601, and other standards.
 
 ## Future Work
 
-TBD
+A draft "Best Practice" was developed many years ago, and contains much useful material, but still requires much more work before it can give concrete guidance to software writers or international standards developers.
