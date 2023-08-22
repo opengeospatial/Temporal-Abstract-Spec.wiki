@@ -11,16 +11,16 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
  
-- [2021-06-14](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2021-06-14) at OGC Members Meeting
+- [2023-08-22](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-08-22) 
 
 Last
 
-- [2020 ??](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/)
+- [2021-06-14](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/021-06-14) at OGC Members Meeting
 
 <details><summary>Older meetings</summary>
 <p>
 
-- [2020 ??](https://github.com/opengeospatial/Environmental-Data-Retrieval-API/wiki/)
+- [2021-06-14](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2021-06-14) at OGC Members Meeting
 
 </p>
 </details>
