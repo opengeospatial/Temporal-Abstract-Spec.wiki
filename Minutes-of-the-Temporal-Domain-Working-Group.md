@@ -13,16 +13,17 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
  
-- [2023-09-25](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-09-25) at OGC Members Meeting, Singapore
+- [2023-10-11](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-10-11) 
 
 Last
 
-- [2023-09-06](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-09-06)
-- [2023-08-31](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-08-31) 
+- [2023-09-25](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-09-25) at OGC Members Meeting, Singapore
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2023-09-06](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-09-06)
+- [2023-08-31](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-08-31) 
 - [2023-08-22](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-08-22) 
 - [2021-06-14](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/021-06-14) at OGC Members Meeting
 - [2021-06-14](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2021-06-14) at OGC Members Meeting
@@ -34,9 +35,9 @@ Pre-GitHub minutes and reports are in the OGC Portal
 
 ## Progress
 
-A draft Abstract Conceptual Model for Time has been developed and will soon be sent to the OGC Architecture Board for their review and approval to release for Public Comment.
+A draft Abstract Conceptual Model for Time has been developed. The OGC Architecture Board reviewed and approved it for release for Public Comment, after some editorial changes and corrections.
 
-There is also enough written material for a more detailed "Logical Model" using the ISO UML framework to show how the Concepts map to the ISO19111, ISO8601, and other standards.
+There is also enough written material for a more detailed "Logical Model" using the ISO UML framework to show how the Concepts map to the ISO19111, ISO8601, and other standards, such as the emerging ISO DIS34000 Temporal Vocabulary.
 
 ## Future Work
 
