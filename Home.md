@@ -4,6 +4,8 @@ First cut at structuring resources to input into the Abstract spec
 
 1. [Minutes of the OGC Temporal Domain Working Group](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Minutes-of-the-Temporal-Domain-Working-Group)
 
+1. We are also experimenting with using an [OGC Slack channel #temporal-DWG](https://ogcpublic.slack.com/archives/C064QBQV5U2)
+
 1. Existing standards
 
 1. Restrictive profiles of existing standards
