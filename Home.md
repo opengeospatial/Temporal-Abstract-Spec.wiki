@@ -16,6 +16,8 @@ Second cut at structuring resources to input into the Abstract Conceptual Model 
 
 1. Restrictive profiles of existing standards
 
+    IETF RFC3339 is a restriction of ISO8601  
+
 1. Other useful [Documents](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Bibliography-and-Useful-References)
 
 1. Stakeholders in temporal infrastructure
