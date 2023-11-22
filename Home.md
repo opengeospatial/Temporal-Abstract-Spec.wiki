@@ -1,6 +1,6 @@
 ## Welcome to the Temporal-Abstract-Spec wiki
 
-First cut at structuring resources to input into the Abstract spec
+Second cut at structuring resources to input into the Abstract Conceptual Model for Time OGC23-049
 
 1. [Minutes of the OGC Temporal Domain Working Group](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Minutes-of-the-Temporal-Domain-Working-Group)
 
@@ -8,13 +8,19 @@ First cut at structuring resources to input into the Abstract spec
 
 1. Existing standards
 
+    ISO19111
+
+    ISO8601
+
+    DIS34000
+
 1. Restrictive profiles of existing standards
 
 1. Other useful [Documents](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Bibliography-and-Useful-References)
 
 1. Stakeholders in temporal infrastructure
 
-    ISO is establishing an [Ad Hoc group on Time](https://committee.iso.org/sites/tc211/home/resolutions.html)
+    ISO established an [Ad Hoc group on Time](https://committee.iso.org/sites/tc211/home/resolutions.html) and has voted to publish a temporal Vocabualry DIS34000
 
     OGC Naming Authority
 
@@ -22,9 +28,13 @@ First cut at structuring resources to input into the Abstract spec
 
     IERS
 
+    [MISB Moving Imagery Standards Board](https://gwg.nga.mil/gwg/focus-groups/Motion_Imagery_Standards_Board_(MISB).html) Processing of moving imagery often needs high precision coordinated time
+
 1. Examples of good and bad practice
+    See [MISB Motion Imagery Handbook, Chapter 6](https://nsgreg.nga.mil/doc/view?i=5470)
 
 1. Examples or catalogue of temporal systems
+    See [Wikipedia List of Calendars](https://en.wikipedia.org/wiki/List_of_calendars) and [Current Time Standards](https://en.wikipedia.org/wiki/Time_standard)
 
 1. Draft text
 
