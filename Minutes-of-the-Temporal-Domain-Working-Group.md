@@ -13,15 +13,16 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
  
-- [2023-12-13](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-12-13) 
+- [2024-01-10](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-01-10) 
 
 Last
 
-- [2023-11-22](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-11-22) 
+- [2023-12-13](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-12-13) 
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2023-11-22](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-11-22) 
 - [2023-11-08](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-11-08) Cancelled
 - [2023-10-25](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-10-25) 
 - [2023-10-11](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-10-11) 
@@ -38,10 +39,10 @@ Pre-GitHub minutes and reports are in the OGC Portal
 
 ## Progress
 
-A draft Abstract Conceptual Model for Time has been developed. The OGC Architecture Board reviewed and approved it for release for Public Comment, after some editorial changes and corrections.
+A draft Abstract Conceptual Model for Time has been developed. The OGC Architecture Board reviewed and approved it for release for Public Comment, after some editorial changes and corrections. Public Comment period ends on 28 Dec 2023. Comments are currently being processed.
 
 There is also enough written material for a more detailed "Logical Model" using the ISO UML framework to show how the Concepts map to the ISO19111, ISO8601, and other standards, such as the emerging ISO DIS34000 Temporal Vocabulary.
 
 ## Future Work
 
-A draft "Best Practice" was developed many years ago, and contains much useful material, but still requires much more work before it can give concrete guidance to software writers or international standards developers.
+A draft "Best Practice" was developed many years ago, and contains much useful material, but still requires much more work before it can give concrete guidance to software writers or international standards developers. Meanwhile, a good source of very good practice is [Chapter 6 of MISB MISP-2023.2: Motion Imagery Handbook, Mar 2023](https://nsgreg.nga.mil/doc/view?i=5470).
