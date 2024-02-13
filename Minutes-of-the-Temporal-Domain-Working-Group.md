@@ -13,15 +13,16 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
  
-- [2024-01-31](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-01-24) Note that the date has changed.
+- [2024-02-14](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-02-14) 
 
 Last
 
-- [2024-01-10](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-01-10) 
+- [2024-01-31](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-01-24) Note that the date has changed.
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2024-01-10](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-01-10) 
 - [2023-12-13](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-12-13) 
 - [2023-11-22](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-11-22) 
 - [2023-11-08](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2023-11-08) Cancelled
