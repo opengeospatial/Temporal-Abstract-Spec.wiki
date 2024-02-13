@@ -17,7 +17,7 @@ Next
 
 Last
 
-- [2024-01-31](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-01-24) Note that the date has changed.
+- [2024-01-31](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-01-24) Note that the date changed to 2024-02-07.
 
 <details><summary>Older meetings</summary>
 <p>
