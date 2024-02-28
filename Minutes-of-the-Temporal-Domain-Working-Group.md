@@ -43,7 +43,7 @@ Pre-GitHub minutes and reports are in the OGC Portal
 
 ## Progress
 
-A draft Abstract Conceptual Model for Time has been developed. The OGC Architecture Board reviewed and approved it for release for Public Comment, after some editorial changes and corrections. Public Comment period ends on 28 Dec 2023. Comments are currently being processed.
+A draft Abstract Conceptual Model for Time has been developed. The OGC Architecture Board reviewed and approved it for release for Public Comment, after some editorial changes and corrections. Public Comment period ended on 28 Dec 2023. Comments were processed the specification improved. The draft now awaits the vote and approval on the OGC Technical Committee, which meets in Delft, Netherlands, on 28 March 2024.
 
 There is also enough written material for a more detailed "Logical Model" using the ISO UML framework to show how the Concepts map to the ISO19111, ISO8601, and other standards, such as the emerging ISO DIS34000 Temporal Vocabulary.
 
