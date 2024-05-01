@@ -13,7 +13,7 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
  
-- [2024-02-28](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-02-28) 
+- [2024-05-08](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-05-08) 
 
 Last
 
