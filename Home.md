@@ -195,7 +195,7 @@ What notation applicable for each regime?
 Answers:
 2012-07-01T00:00:00 minus  2012-06-30T23:59:00 = 60 possibly, if local time is UTC
 
-2012-07-01T00:00:00Z minus  2012-06-30T23:59:00Z = 61 precisely because ‘Z’ implies UTC, and leap seconds only introduced at midnight UTC
+2012-07-01T00:00:00Z minus  2012-06-30T23:59:00Z = 61 precisely because ‘Z’ implies UTC, and leap seconds only introduced at "midnight" UTC
 
 ### Mixed Regimes
 
