@@ -1,41 +1,43 @@
 ## Welcome to the Temporal-Abstract-Spec wiki
 
-Second cut at structuring resources to input into the Abstract Conceptual Model for Time OGC23-049
+As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical Committee vote for publication, much of the content below is now unnecessary and will be removed.
 
 1. [Minutes of the OGC Temporal Domain Working Group](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Minutes-of-the-Temporal-Domain-Working-Group)
 
 1. We are also experimenting with using an [OGC Slack channel #temporal-DWG](https://ogcpublic.slack.com/archives/C064QBQV5U2)
 
-1. Existing standards
+1. Existing standards:
 
-    ISO19111
+    [ISO19111](https://www.iso.org/standard/74039.html) has largely supplanted the now outdated [ISO19108](https://www.iso.org/standard/26013.html);.
 
-    ISO8601
+    [ISO8601](https://www.iso.org/iso-8601-date-and-time-format.html);
 
-    DIS34000
+    [ISO34000](https://www.iso.org/standard/77019.html)
 
-1. Restrictive profiles of existing standards
+1. Restrictive profiles of existing standards:
 
-    IETF RFC3339 is a restriction of ISO8601  
+    [IETF RFC3339 Date and Time on the Internet: Timestamps](https://datatracker.ietf.org/doc/html/rfc3339) is a useful restriction of ISO8601;
+
+    [W3C Data and Time Format](https://www.w3.org/TR/NOTE-datetime) is another restriction of ISO8601. 
 
 1. Other useful [Documents](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Bibliography-and-Useful-References)
 
-1. Stakeholders in temporal infrastructure
+1. Stakeholders in temporal infrastructure:
 
-    ISO established an [Ad Hoc group on Time](https://committee.iso.org/sites/tc211/home/resolutions.html) and has voted to publish a temporal Vocabualry DIS34000
+    ISO established an [Ad Hoc group on Time](https://committee.iso.org/sites/tc211/home/resolutions.html) and published a Temporal Vocabulary ISO34000. There is also an approved ISO project to develop tags to indicate a variety of widely used calendars;
+)
+    [OGC Naming Authority](https://www.ogc.org/about-ogc/policies/ogcna/ has a [machinable register of some temporal Coordinate Reference Systems](https://defs.opengis.net/vocprez/object?uri=http%3A%2F%2Fwww.opengis.net%2Fdef%2Ftrs%2F&_profile=skos);
 
-    OGC Naming Authority
+    [BIPM](https://www.bipm.org/en/) is responsible for coordinating atomic time across the globe and maintaining a civil Universal Coordinated Time (UTC) which is the basis for the Gregorian Calendar. It also defines the fundamental constants, such as the second, kilogramme and metre;
+)
+    [IERS](https://www.iers.org/IERS/EN/Home/home_node.html) is responsible for tracking Earth's rotation with respect to the stars and the Sun, and declares when leap seconds should be introduced into UTC so that the Gregorian Calendar maintains consistency with the Earth's rotation with respect to the Sun, to a precision of better than one second. This portantial discrepancy is because the second is now defined by atomic clocks rather than a fraction of the rotation period of the Earth.
 
-    BIPM
+    [MISB Moving Imagery Standards Board](https://gwg.nga.mil/gwg/focus-groups/Motion_Imagery_Standards_Board_(MISB).html) Processing of moving imagery often needs high precision coordinated time and Chapter 6 in this document defines good or best practice.
 
-    IERS
+1. Examples of good and bad practice:
+    See [MISB Motion Imagery Handbook, Chapter 6](https://nsgreg.nga.mil/doc/view?i=5470).
 
-    [MISB Moving Imagery Standards Board](https://gwg.nga.mil/gwg/focus-groups/Motion_Imagery_Standards_Board_(MISB).html) Processing of moving imagery often needs high precision coordinated time
-
-1. Examples of good and bad practice
-    See [MISB Motion Imagery Handbook, Chapter 6](https://nsgreg.nga.mil/doc/view?i=5470)
-
-1. Examples or catalogue of temporal systems
+1. Examples or catalogue of temporal systems:
     See [Wikipedia List of Calendars](https://en.wikipedia.org/wiki/List_of_calendars) and [Current Time Standards](https://en.wikipedia.org/wiki/Time_standard)
 
 1. Draft text
