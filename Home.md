@@ -34,6 +34,8 @@ As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical
 
     [MISB Moving Imagery Standards Board](https://gwg.nga.mil/gwg/focus-groups/Motion_Imagery_Standards_Board_(MISB).html) Processing of moving imagery often needs high precision coordinated time and Chapter 6 in this document defines good or best practice.
 
+    [IETF](https://www.ietf.org/) has several RFCs that are about time, such as the RFC3339 above, the NTP Network Time Protocol](https://www.rfc-editor.org/rfc/rfc5905.html) and the recently proposed [TZif Time Zone Information Format](https://datatracker.ietf.org/doc/html/rfc8536).
+
 1. Examples of good and bad practice:
     See [MISB Motion Imagery Handbook, Chapter 6](https://nsgreg.nga.mil/doc/view?i=5470).
 
