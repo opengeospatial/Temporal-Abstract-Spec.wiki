@@ -13,15 +13,16 @@ Members of the OGC can also access [recordings of the meetings](https://portal.o
 
 Next
  
-- [2024-05-22](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-05-22) 
+- [2024-06-18](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-06-18) At Montreal Members Meeting
 
 Last
 
-- [2024-05-08](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-05-08) 
+- [2024-05-22](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-05-22) 
 
 <details><summary>Older meetings</summary>
 <p>
 
+- [2024-05-08](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-05-08) 
 - [2024-03-24](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-03-24) At Delft Members Meeting 
 - [2024-03-20](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-03-20) 
 - [2024-02-28](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/2024-02-28) 
