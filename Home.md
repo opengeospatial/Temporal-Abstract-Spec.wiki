@@ -25,11 +25,11 @@ As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical
 1. Stakeholders in temporal infrastructure:
 
     ISO established an [Ad Hoc group on Time](https://committee.iso.org/sites/tc211/home/resolutions.html) and published a Temporal Vocabulary ISO34000. There is also an approved ISO project to develop tags to indicate a variety of widely used calendars;
-)
-    [OGC Naming Authority](https://www.ogc.org/about-ogc/policies/ogcna/ has a [machinable register of some temporal Coordinate Reference Systems](https://defs.opengis.net/vocprez/object?uri=http%3A%2F%2Fwww.opengis.net%2Fdef%2Ftrs%2F&_profile=skos);
+
+    [OGC Naming Authority](https://www.ogc.org/about-ogc/policies/ogcna/) has a [machinable register of some temporal Coordinate Reference Systems](https://defs.opengis.net/vocprez/object?uri=http%3A%2F%2Fwww.opengis.net%2Fdef%2Ftrs%2F&_profile=skos);
 
     [BIPM](https://www.bipm.org/en/) is responsible for coordinating atomic time across the globe and maintaining a civil Universal Coordinated Time (UTC) which is the basis for the Gregorian Calendar. It also defines the fundamental constants, such as the second, kilogramme and metre;
-)
+
     [IERS](https://www.iers.org/IERS/EN/Home/home_node.html) is responsible for tracking Earth's rotation with respect to the stars and the Sun, and declares when leap seconds should be introduced into UTC so that the Gregorian Calendar maintains consistency with the Earth's rotation with respect to the Sun, to a precision of better than one second. This portantial discrepancy is because the second is now defined by atomic clocks rather than a fraction of the rotation period of the Earth.
 
     [MISB Moving Imagery Standards Board](https://gwg.nga.mil/gwg/focus-groups/Motion_Imagery_Standards_Board_(MISB).html) Processing of moving imagery often needs high precision coordinated time and Chapter 6 in this document defines good or best practice.
