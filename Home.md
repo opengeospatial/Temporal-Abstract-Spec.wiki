@@ -42,24 +42,10 @@ As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical
 1. Examples or catalogue of temporal systems:
     See [Wikipedia List of Calendars](https://en.wikipedia.org/wiki/List_of_calendars) and [Current Time Standards](https://en.wikipedia.org/wiki/Time_standard)
 
-1. Draft text
-
-**Quid est ergo tempus?**
-
-**Si nemo ex me quaerat, scio.**
-
-**Si quaerenti explicare velim, nescio.**
-
-         Saint Augustine, Confessions, XI
-
-_What then is time?_
-
-_If no one asks me, I know._
-
-_If I wish to explain to him who asks, I do not know._
+1. Useful Snippets that may not have made it into the Abstract COnceptual Model for time
 
 ## Temporal Regimes
-This conceptual model proposes four `regimes`:
+The conceptual model proposed several `regimes`:
 1. Event Regime  -     No clocks, logic only 
 1. Clock Regime  -     Clocks, ticks, integer arithmetic only, no –ve times
 1. Coordinate Regime - CRSs, number line to interpolate between ticks, real arithmetic, extrapolate before zero/datum/epoch
@@ -71,6 +57,8 @@ Set of EVENTS ordered in time (ta, tb, tc, … tn), that may be:
     Countably infinite (like the integers)
 
 No clocks
+
+USually there is no Epoch, until an event can be related to another Temporal Reference System
 
 Simple Logic Operators defined to determine if 2 times are: The same, or one earlier, the other later (maybe an earliest and latest times?)
 
@@ -88,7 +76,7 @@ Any 3 or 4 events could allow logic (Allen 1983) such as:
 
 No other times exist or can be interpolated
 
-Similar to RCC8 spatial operators
+Similar to RCC8 spatial operators, and the logic is a formal mathematical algebra.
 
 Not sure about continuum. Probably OK. Operations are the distinguishing features.
 
@@ -225,7 +213,7 @@ Accountancy? Weeks and months!
 Plenty of calendars in this regime
 
 ## Time Scales and Calendars
-All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time interval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no method of determining them.    
+All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time interval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no obvious method of determining them.    
 
 ### registering temporal CRSs and Calendars
 Simple Temporal CRS form for registration
