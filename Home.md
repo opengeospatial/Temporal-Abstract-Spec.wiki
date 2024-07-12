@@ -22,7 +22,9 @@ As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical
 
     [W3C Data and Time Format](https://www.w3.org/TR/NOTE-datetime) is another restriction of ISO8601. 
 
-1. Other useful [Documents](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Bibliography-and-Useful-References)
+1. Useful [References](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Bibliography-and-Useful-References)
+
+1. [Useful Snippets](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Useful-Info)
 
 1. Stakeholders in temporal infrastructure:
 
