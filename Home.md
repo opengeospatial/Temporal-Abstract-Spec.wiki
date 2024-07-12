@@ -44,7 +44,7 @@ As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical
 1. Examples or catalogue of temporal systems:
     See [Wikipedia List of Calendars](https://en.wikipedia.org/wiki/List_of_calendars) and [Current Time Standards](https://en.wikipedia.org/wiki/Time_standard)
 
-1. Useful [Snippets](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Useful-Info) that may not have made it into the Abstract COnceptual Model for time
+1. Useful [Snippets](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Useful-Info) that may not have made it into the Abstract Conceptual Model for time
 
 ## Time Scales and Calendars
 All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time interval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no obvious method of determining them.    
