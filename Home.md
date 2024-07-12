@@ -6,6 +6,8 @@ As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical
 
 1. We are also experimenting with using an [OGC Slack channel #temporal-DWG](https://ogcpublic.slack.com/archives/C064QBQV5U2)
 
+1. Current Workplan
+
 1. Existing standards:
 
     [ISO19111](https://www.iso.org/standard/74039.html) has largely supplanted the now outdated [ISO19108](https://www.iso.org/standard/26013.html);.
