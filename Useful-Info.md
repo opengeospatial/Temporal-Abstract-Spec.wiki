@@ -122,6 +122,12 @@ Algorithmic rather than observed calendar
 ## Other topics
 ### Notation is not a Timescale, CRS or Calendar
 
+### Timescale and Timeline are different
+
+A Timescale is regular/homogenous and monotonic, with usually only one UoM, but may be continuous or discrete.
+
+A Timeline may hav gaps, or even duplicated times, so not necessarily monotonic, and may have several incompatible UoMs.
+
 ISO 8601:2004:  2014-10-07T10:20:00.0
 
 Is 0000-01-01T00:00:00.0 valid?
