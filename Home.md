@@ -28,7 +28,7 @@ As the Abstract Conceptual Model for Time OGC23-049 is approved and is being pub
 
     ISO established an [Ad Hoc group on Time](https://committee.iso.org/sites/tc211/home/resolutions.html) and published a Temporal Vocabulary ISO34000. There is also an approved ISO project to develop tags to indicate a variety of widely used calendars;
 
-    [OGC Naming Authority](https://www.ogc.org/about-ogc/policies/ogcna/) has a [machinable register of some temporal Coordinate Reference Systems](https://defs.opengis.net/vocprez/object?uri=http%3A%2F%2Fwww.opengis.net%2Fdef%2Ftrs%2F&_profile=skos);
+    [OGC Naming Authority](https://www.ogc.org/about-ogc/policies/ogcna/) has a [machinable register of some Temporal Coordinate Reference Systems](https://defs.opengis.net/vocprez/object?uri=http%3A%2F%2Fwww.opengis.net%2Fdef%2Ftrs%2F&_profile=skos);
 
     [BIPM](https://www.bipm.org/en/) is responsible for coordinating atomic time across the globe and maintaining a civil Universal Coordinated Time (UTC) which is the basis for the Gregorian Calendar. It also defines the fundamental constants, such as the second, kilogramme and metre;
 
