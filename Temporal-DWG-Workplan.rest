@@ -1,4 +1,4 @@
-Following the publication of the Abstract Conceptual Model for Time (OGC23-049r2), it is envisaged that the TEmporal DWG will work on devising and publishing Best Practices.
+Following the publication of the Abstract Conceptual Model for Time (OGC23-049r2), it is envisaged that the Temporal DWG will work on devising and publishing Best Practices.
 
 * Register Temporal Coordinate Reference Systems with the OGC Naming Authority 
     * Add 360Day year as Temporal CRS 
