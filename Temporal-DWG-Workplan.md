@@ -7,3 +7,8 @@ Following the publication of the Abstract COnceptual Model for Time (OGC23-049r1
 * Refine "Use UTC 'Z'" best practice
 * Trawl NGA/DoD Imagery HAndbook Chapter 6 for best practices
 * Propose Temporal Best Practices 
+
+
+
+
+
