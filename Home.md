@@ -1,6 +1,6 @@
 ## Welcome to the Temporal-Abstract-Spec wiki
 
-As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical Committee vote for publication, much of the content below is now unnecessary and will be removed.
+As the Abstract Conceptual Model for Time OGC23-049 is approved and is being published, some of the content below may be unnecessary and could be removed.
 
 1. [Minutes of the OGC Temporal Domain Working Group](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Minutes-of-the-Temporal-Domain-Working-Group)
 
@@ -10,11 +10,11 @@ As the Abstract Conceptual Model for Time OGC23-049 has passed the OGC Technical
 
 1. Existing standards:
 
-    [ISO19111](https://www.iso.org/standard/74039.html) has largely supplanted the now outdated [ISO19108](https://www.iso.org/standard/26013.html);.
+    [ISO19111](https://www.iso.org/standard/74039.html) has largely supplanted the now outdated [ISO19108](https://www.iso.org/standard/26013.html);
 
-    [ISO8601](https://www.iso.org/iso-8601-date-and-time-format.html);
+    [ISO8601](https://www.iso.org/iso-8601-date-and-time-format.html) is being updated for open ended time intervals;
 
-    [ISO34000](https://www.iso.org/standard/77019.html)
+    [ISO34000](https://www.iso.org/standard/77019.html) includes teminology suitable for the relativistic regime.
 
 1. Restrictive profiles of existing standards:
 
