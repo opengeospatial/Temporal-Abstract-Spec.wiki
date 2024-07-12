@@ -50,7 +50,8 @@ As the Abstract Conceptual Model for Time OGC23-049 is approved and is being pub
 All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time interval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no obvious method of determining them.    
 
 ### Registering Temporal CRSs and Calendars
-Simple Temporal CRS form for registration
+
+#### Simple Temporal CRS form for registration
 
 Clearly specified and determined datum (epoch)
 
