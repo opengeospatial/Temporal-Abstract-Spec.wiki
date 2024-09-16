@@ -14,7 +14,7 @@ As the Abstract Conceptual Model for Time OGC23-049 is approved and is being pub
 
     [ISO8601](https://www.iso.org/iso-8601-date-and-time-format.html) is being updated for open ended time intervals;
 
-    [ISO34000](https://www.iso.org/standard/77019.html) includes teminology suitable for the relativistic regime.
+    [ISO34000](https://www.iso.org/standard/77019.html) includes terminology suitable for the relativistic regime, but several different definitions of a `timescale`.
 
 1. Restrictive profiles of existing standards:
 
@@ -32,7 +32,7 @@ As the Abstract Conceptual Model for Time OGC23-049 is approved and is being pub
 
     [BIPM](https://www.bipm.org/en/) is responsible for coordinating atomic time across the globe and maintaining a civil Universal Coordinated Time (UTC) which is the basis for the Gregorian Calendar. It also defines the fundamental constants, such as the second, kilogramme and metre;
 
-    [IERS](https://www.iers.org/IERS/EN/Home/home_node.html) is responsible for tracking Earth's rotation with respect to the stars and the Sun, and declares when leap seconds should be introduced into UTC so that the Gregorian Calendar maintains consistency with the Earth's rotation with respect to the Sun, to a precision of better than one second. This portantial discrepancy is because the second is now defined by atomic clocks rather than a fraction of the rotation period of the Earth.
+    [IERS](https://www.iers.org/IERS/EN/Home/home_node.html) is responsible for tracking Earth's rotation with respect to the stars and the Sun, and declares when leap seconds should be introduced into UTC so that the Gregorian Calendar maintains consistency with the Earth's rotation with respect to the Sun, to a precision of better than one second. This potential discrepancy is because the second is now defined by atomic clocks rather than a fraction of the rotation period of the Earth.
 
     [MISB Moving Imagery Standards Board](https://gwg.nga.mil/gwg/focus-groups/Motion_Imagery_Standards_Board_(MISB).html) Processing of moving imagery often needs high precision coordinated time and Chapter 6 in this document defines good or best practice.
 
@@ -47,7 +47,7 @@ As the Abstract Conceptual Model for Time OGC23-049 is approved and is being pub
 1. Useful [Snippets](https://github.com/opengeospatial/Temporal-Abstract-Spec/wiki/Useful-Info) that may not have made it into the Abstract Conceptual Model for time
 
 ## Time Scales and Calendars
-All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time interval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no obvious method of determining them.    
+All defined timescales and calendars, as they are based on physical devices, have a temporal scope; That is, a time interval for which they are valid. Outside of the this interval, people may still choose to use that temporal reference system, but with indeterminate accuracy and precision, and no obvious methods of determining them.    
 
 ### Registering Temporal CRSs and Calendars
 
