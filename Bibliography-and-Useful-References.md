@@ -14,6 +14,7 @@
 ## General 
 * Draft OGC Temporal Best Practice, V0.3, 2014
 * Time, Calendars and Clocks, Series 601, Ladybird Books Ltd., 1973. (Children's book, but excellent 10 minute introduction.)
+* Ian Mallett's excellent [descriptions](https://geometrian.com/programming/reference/timestds/index.php)
 
 ## Other 
 * Universal Coordinated Time (UTC) Bureau International des Poids et Mesures [BIPM](http://www.bipm.org)
